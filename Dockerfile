@@ -3,4 +3,6 @@ FROM ubuntu:latest
 
 # Creacion de  usuario sin privilegio 
 RUN useradd -ms /bin/bash estudiante
+#Defino el directorio de trabajo
 WORKDIR /home/estudiante
+
