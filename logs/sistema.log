@@ -1,0 +1,180 @@
+2026-12-02 08:00:25 [INFO] cron: Conexion aceptada desde 192.168.1.11
+2026-12-02 08:01:04 [INFO] sshd: Conexion aceptada desde 192.168.1.66
+2026-12-02 08:01:22 [WARNING] sshd: Intento de login fallido desde 10.0.0.2
+2026-12-02 08:01:42 [INFO] sshd: Conexion aceptada desde 192.168.1.74
+2026-12-02 08:01:54 [INFO] cron: Conexion aceptada desde 192.168.1.75
+2026-12-02 08:02:36 [WARNING] systemd: Uso de disco al 81%
+2026-12-02 08:03:16 [INFO] cron: Servicio iniciado
+2026-12-02 08:03:28 [INFO] backup: Servicio iniciado
+2026-12-02 08:04:10 [INFO] backup: Respaldo diario completado
+2026-12-02 08:04:50 [WARNING] mysql: Uso de disco al 84%
+2026-12-02 08:05:26 [INFO] mysql: Respaldo diario completado
+2026-12-02 08:06:08 [INFO] systemd: Peticion GET /index.html 200
+2026-12-02 08:06:57 [WARNING] cron: Intento de login fallido desde 10.0.0.9
+2026-12-02 08:07:33 [INFO] nginx: Sesion cerrada para usuario admin
+2026-12-02 08:07:42 [INFO] sshd: Servicio iniciado
+2026-12-02 08:08:08 [INFO] cron: Consulta ejecutada en 0.07s
+2026-12-02 08:08:55 [INFO] sshd: Respaldo diario completado
+2026-12-02 08:09:44 [INFO] nginx: Uso de memoria normal
+2026-12-02 08:09:54 [INFO] nginx: Tarea programada ejecutada correctamente
+2026-12-02 08:10:43 [INFO] nginx: Uso de memoria normal
+2026-12-02 08:11:33 [INFO] systemd: Respaldo diario completado
+2026-12-02 08:12:07 [INFO] nginx: Tarea programada ejecutada correctamente
+2026-12-02 08:12:15 [INFO] cron: Servicio iniciado
+2026-12-02 08:12:35 [INFO] systemd: Uso de memoria normal
+2026-12-02 08:12:50 [INFO] systemd: Sesion cerrada para usuario admin
+2026-12-02 08:13:22 [INFO] backup: Consulta ejecutada en 0.047s
+2026-12-02 08:14:10 [INFO] systemd: Servicio iniciado
+2026-12-02 08:14:26 [INFO] cron: Peticion GET /index.html 200
+2026-12-02 08:15:02 [INFO] backup: Sesion cerrada para usuario admin
+2026-12-02 08:15:16 [INFO] systemd: Respaldo diario completado
+2026-12-02 08:16:05 [INFO] backup: Conexion aceptada desde 192.168.1.60
+2026-12-02 08:16:53 [INFO] backup: Consulta ejecutada en 0.052s
+2026-12-02 08:17:04 [INFO] systemd: Conexion aceptada desde 192.168.1.26
+2026-12-02 08:17:13 [INFO] cron: Tarea programada ejecutada correctamente
+2026-12-02 08:17:56 [WARNING] sshd: Respuesta lenta del servidor
+2026-12-02 08:18:35 [INFO] sshd: Conexion aceptada desde 192.168.1.11
+2026-12-02 08:18:53 [INFO] backup: Sesion cerrada para usuario admin
+2026-12-02 08:19:36 [INFO] nginx: Tarea programada ejecutada correctamente
+2026-12-02 08:20:10 [INFO] systemd: Tarea programada ejecutada correctamente
+2026-12-02 08:20:21 [INFO] mysql: Sesion cerrada para usuario admin
+2026-12-02 08:21:10 [INFO] cron: Peticion GET /index.html 200
+2026-12-02 08:21:38 [INFO] cron: Conexion aceptada desde 192.168.1.99
+2026-12-02 08:22:16 [INFO] nginx: Tarea programada ejecutada correctamente
+2026-12-02 08:22:37 [INFO] backup: Servicio iniciado
+2026-12-02 08:22:56 [INFO] backup: Respaldo diario completado
+2026-12-02 08:23:15 [INFO] backup: Peticion GET /index.html 200
+2026-12-02 08:23:45 [INFO] mysql: Peticion GET /index.html 200
+2026-12-02 08:24:21 [INFO] nginx: Conexion aceptada desde 192.168.1.37
+2026-12-02 08:24:56 [INFO] nginx: Respaldo diario completado
+2026-12-02 08:25:23 [WARNING] nginx: Uso de disco al 84%
+2026-12-02 08:25:58 [INFO] cron: Uso de memoria normal
+2026-12-02 08:26:42 [INFO] sshd: Respaldo diario completado
+2026-12-02 08:26:52 [WARNING] mysql: Intento de login fallido desde 10.0.0.4
+2026-12-02 08:27:27 [INFO] cron: Respaldo diario completado
+2026-12-02 08:27:57 [INFO] systemd: Tarea programada ejecutada correctamente
+2026-12-02 08:28:12 [INFO] cron: Conexion aceptada desde 192.168.1.21
+2026-12-02 08:28:54 [INFO] systemd: Servicio iniciado
+2026-12-02 08:29:37 [INFO] systemd: Respaldo diario completado
+2026-12-02 08:30:17 [INFO] backup: Conexion aceptada desde 192.168.1.94
+2026-12-02 08:31:03 [INFO] sshd: Servicio iniciado
+2026-12-02 08:31:20 [WARNING] cron: Uso de disco al 85%
+2026-12-02 08:31:57 [INFO] cron: Respaldo diario completado
+2026-12-02 08:32:36 [INFO] systemd: Conexion aceptada desde 192.168.1.96
+2026-12-02 08:33:03 [INFO] systemd: Consulta ejecutada en 0.066s
+2026-12-02 08:33:16 [INFO] backup: Conexion aceptada desde 192.168.1.58
+2026-12-02 08:33:32 [WARNING] backup: Uso de disco al 83%
+2026-12-02 08:33:46 [INFO] systemd: Tarea programada ejecutada correctamente
+2026-12-02 08:33:54 [INFO] nginx: Uso de memoria normal
+2026-12-02 08:34:34 [INFO] sshd: Sesion cerrada para usuario admin
+2026-12-02 08:34:45 [INFO] backup: Conexion aceptada desde 192.168.1.99
+2026-12-02 08:34:54 [INFO] systemd: Peticion GET /index.html 200
+2026-12-02 08:35:16 [INFO] systemd: Uso de memoria normal
+2026-12-02 08:35:36 [INFO] mysql: Sesion cerrada para usuario admin
+2026-12-02 08:35:53 [INFO] systemd: Tarea programada ejecutada correctamente
+2026-12-02 08:36:26 [WARNING] nginx: Uso de disco al 87%
+2026-12-02 08:36:35 [INFO] cron: Tarea programada ejecutada correctamente
+2026-12-02 08:37:25 [INFO] mysql: Servicio iniciado
+2026-12-02 08:37:38 [INFO] systemd: Tarea programada ejecutada correctamente
+2026-12-02 08:38:14 [INFO] cron: Peticion GET /index.html 200
+2026-12-02 08:39:04 [INFO] systemd: Consulta ejecutada en 0.045s
+2026-12-02 08:39:35 [INFO] cron: Tarea programada ejecutada correctamente
+2026-12-02 08:40:03 [INFO] sshd: Uso de memoria normal
+2026-12-02 08:40:53 [INFO] sshd: Sesion cerrada para usuario admin
+2026-12-02 08:41:02 [INFO] sshd: Peticion GET /index.html 200
+2026-12-02 08:41:12 [INFO] nginx: Servicio iniciado
+2026-12-02 08:41:25 [INFO] systemd: Sesion cerrada para usuario admin
+2026-12-02 08:41:39 [INFO] backup: Uso de memoria normal
+2026-12-02 08:42:04 [INFO] sshd: Servicio iniciado
+2026-12-02 08:42:13 [INFO] nginx: Tarea programada ejecutada correctamente
+2026-12-02 08:42:23 [INFO] backup: Tarea programada ejecutada correctamente
+2026-12-02 08:42:35 [WARNING] systemd: Respuesta lenta del servidor
+2026-12-02 08:42:57 [INFO] backup: Peticion GET /index.html 200
+2026-12-02 08:43:12 [WARNING] nginx: Uso de disco al 85%
+2026-12-02 08:43:57 [INFO] nginx: Peticion GET /index.html 200
+2026-12-02 08:44:30 [INFO] backup: Sesion cerrada para usuario admin
+2026-12-02 08:44:36 [WARNING] nginx: Uso de disco al 89%
+2026-12-02 08:45:16 [INFO] cron: Peticion GET /index.html 200
+2026-12-02 08:45:27 [INFO] mysql: Consulta ejecutada en 0.086s
+2026-12-02 08:46:03 [INFO] backup: Consulta ejecutada en 0.066s
+2026-12-02 08:46:27 [INFO] mysql: Peticion GET /index.html 200
+2026-12-02 08:46:44 [INFO] mysql: Servicio iniciado
+2026-12-02 08:47:11 [INFO] sshd: Conexion aceptada desde 192.168.1.11
+2026-12-02 08:47:56 [INFO] mysql: Consulta ejecutada en 0.022s
+2026-12-02 08:48:04 [INFO] sshd: Consulta ejecutada en 0.066s
+2026-12-02 08:48:51 [INFO] nginx: Sesion cerrada para usuario admin
+2026-12-02 08:49:25 [INFO] cron: Uso de memoria normal
+2026-12-02 08:49:46 [INFO] nginx: Respaldo diario completado
+2026-12-02 08:49:53 [INFO] nginx: Servicio iniciado
+2026-12-02 08:50:19 [WARNING] systemd: Intento de login fallido desde 10.0.0.9
+2026-12-02 08:51:05 [INFO] cron: Conexion aceptada desde 192.168.1.13
+2026-12-02 08:51:26 [INFO] sshd: Conexion aceptada desde 192.168.1.52
+2026-12-02 08:51:32 [INFO] nginx: Peticion GET /index.html 200
+2026-12-02 08:52:14 [INFO] backup: Servicio iniciado
+2026-12-02 08:53:04 [INFO] backup: Respaldo diario completado
+2026-12-02 08:53:40 [INFO] cron: Servicio iniciado
+2026-12-02 08:54:30 [INFO] backup: Servicio iniciado
+2026-12-02 08:55:07 [INFO] backup: Conexion aceptada desde 192.168.1.89
+2026-12-02 08:55:49 [ERROR] backup: Falla critica en el respaldo. Clave de recuperacion: BANDERA{Has_superado_nivel3}
+2026-12-02 08:56:37 [INFO] mysql: Tarea programada ejecutada correctamente
+2026-12-02 08:56:44 [INFO] cron: Tarea programada ejecutada correctamente
+2026-12-02 08:57:17 [WARNING] backup: Uso de disco al 89%
+2026-12-02 08:58:05 [INFO] cron: Conexion aceptada desde 192.168.1.60
+2026-12-02 08:58:14 [INFO] mysql: Tarea programada ejecutada correctamente
+2026-12-02 08:58:52 [INFO] sshd: Uso de memoria normal
+2026-12-02 08:59:01 [INFO] nginx: Peticion GET /index.html 200
+2026-12-02 08:59:47 [INFO] systemd: Consulta ejecutada en 0.011s
+2026-12-02 09:00:22 [INFO] mysql: Conexion aceptada desde 192.168.1.80
+2026-12-02 09:01:07 [INFO] mysql: Servicio iniciado
+2026-12-02 09:01:28 [INFO] mysql: Sesion cerrada para usuario admin
+2026-12-02 09:02:09 [WARNING] cron: Uso de disco al 88%
+2026-12-02 09:02:31 [WARNING] mysql: Uso de disco al 88%
+2026-12-02 09:02:54 [INFO] mysql: Uso de memoria normal
+2026-12-02 09:03:28 [INFO] sshd: Peticion GET /index.html 200
+2026-12-02 09:03:38 [WARNING] systemd: Intento de login fallido desde 10.0.0.2
+2026-12-02 09:04:15 [INFO] systemd: Consulta ejecutada en 0.028s
+2026-12-02 09:04:33 [INFO] sshd: Servicio iniciado
+2026-12-02 09:05:11 [INFO] nginx: Servicio iniciado
+2026-12-02 09:05:56 [INFO] backup: Tarea programada ejecutada correctamente
+2026-12-02 09:06:24 [INFO] cron: Uso de memoria normal
+2026-12-02 09:06:30 [WARNING] cron: Intento de login fallido desde 10.0.0.8
+2026-12-02 09:07:00 [INFO] nginx: Consulta ejecutada en 0.046s
+2026-12-02 09:07:29 [INFO] nginx: Respaldo diario completado
+2026-12-02 09:07:54 [INFO] nginx: Tarea programada ejecutada correctamente
+2026-12-02 09:08:44 [INFO] sshd: Sesion cerrada para usuario admin
+2026-12-02 09:09:12 [INFO] sshd: Tarea programada ejecutada correctamente
+2026-12-02 09:09:44 [INFO] nginx: Sesion cerrada para usuario admin
+2026-12-02 09:09:52 [INFO] mysql: Servicio iniciado
+2026-12-02 09:10:14 [INFO] systemd: Peticion GET /index.html 200
+2026-12-02 09:10:46 [INFO] sshd: Consulta ejecutada en 0.072s
+2026-12-02 09:11:26 [INFO] cron: Conexion aceptada desde 192.168.1.95
+2026-12-02 09:11:57 [INFO] systemd: Servicio iniciado
+2026-12-02 09:12:20 [WARNING] systemd: Respuesta lenta del servidor
+2026-12-02 09:12:35 [INFO] systemd: Sesion cerrada para usuario admin
+2026-12-02 09:12:56 [INFO] mysql: Sesion cerrada para usuario admin
+2026-12-02 09:13:42 [INFO] cron: Consulta ejecutada en 0.017s
+2026-12-02 09:13:57 [INFO] mysql: Peticion GET /index.html 200
+2026-12-02 09:14:33 [INFO] backup: Respaldo diario completado
+2026-12-02 09:15:06 [INFO] systemd: Peticion GET /index.html 200
+2026-12-02 09:15:16 [INFO] cron: Tarea programada ejecutada correctamente
+2026-12-02 09:15:36 [INFO] nginx: Peticion GET /index.html 200
+2026-12-02 09:16:07 [INFO] systemd: Peticion GET /index.html 200
+2026-12-02 09:16:29 [INFO] nginx: Uso de memoria normal
+2026-12-02 09:17:10 [INFO] nginx: Peticion GET /index.html 200
+2026-12-02 09:17:32 [INFO] cron: Uso de memoria normal
+2026-12-02 09:17:56 [INFO] sshd: Consulta ejecutada en 0.092s
+2026-12-02 09:18:31 [INFO] backup: Tarea programada ejecutada correctamente
+2026-12-02 09:19:09 [INFO] systemd: Peticion GET /index.html 200
+2026-12-02 09:19:28 [INFO] cron: Tarea programada ejecutada correctamente
+2026-12-02 09:20:17 [INFO] mysql: Uso de memoria normal
+2026-12-02 09:20:57 [WARNING] sshd: Uso de disco al 84%
+2026-12-02 09:21:38 [INFO] sshd: Sesion cerrada para usuario admin
+2026-12-02 09:22:23 [INFO] nginx: Consulta ejecutada en 0.091s
+2026-12-02 09:22:35 [WARNING] sshd: Respuesta lenta del servidor
+2026-12-02 09:23:04 [INFO] nginx: Conexion aceptada desde 192.168.1.3
+2026-12-02 09:23:43 [INFO] nginx: Sesion cerrada para usuario admin
+2026-12-02 09:24:29 [INFO] cron: Peticion GET /index.html 200
+2026-12-02 09:24:49 [INFO] sshd: Sesion cerrada para usuario admin
+2026-12-02 09:24:55 [INFO] cron: Consulta ejecutada en 0.012s
+2026-12-02 09:25:16 [INFO] cron: Respaldo diario completado
+2026-12-02 09:25:52 [INFO] sshd: Consulta ejecutada en 0.048s
